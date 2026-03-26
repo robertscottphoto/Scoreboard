@@ -1,0 +1,40 @@
+*{
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+}
+
+.box {
+    width: 160px;
+    margin: 10px;
+    border: 3px solid red;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 10px;
+    background-color: navy;
+    color: white;
+}
+
+p {
+    font-size: 50px;
+    background: black;
+    text-align: center;
+    vertical-align: middle;
+}
+
+button {
+    background-color: aqua;
+    border-style: none;
+}
+
+button:hover {
+    background-color: red;
+    border-style: none;
+}

@@ -32,5 +32,3 @@ function gaddThree() {
   gtally += 3
   guestScore.textContent = gtally
 }
-//Print winning side
-

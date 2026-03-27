@@ -1,29 +1,35 @@
 <html>
     <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Bitcount+Single:wght@100..900&family=Commissioner:wght@100..900&display=swap" rel="stylesheet">
         <link rel="stylesheet" href="index.css">
+
     </head>
     <body>
-        <div>
-            <h3>Winning Side:</h3>
+        <div class="winning">
+            <h3 class="bit-800">Winning Side:</h3><span class="bit-800" id="winning-text">Even Score.</span>
             <p id="winning"></p>
         </div>
         <div class="container">
-            <div class="box">
-                <h3>HOME</h3>
-                <p id="homeScore"></p>
-                <div class="btn-container">
-                    <button id="hOne" onclick="haddOne()">+1</button>
-                    <button id="hTwo" onclick="haddTwo()">+2</button>
-                    <button id="hThree" onclick="haddThree()">+3</button>
+            <div class="contentContainer">
+                <div class="box">
+                    <h3 class="bit-800">HOME</h3>
+                    <p id="homeScore" class="bit-800 scorebox"></p>
+                    <div class="btn-container">
+                        <button id="hOne" onclick="haddOne()" class="bit-100">+1</button>
+                        <button id="hTwo" onclick="haddTwo()" class="bit-100">+2</button>
+                        <button id="hThree" onclick="haddThree()"class="bit-100">+3</button>
+                    </div>
                 </div>
-            </div>
-            <div class="box">
-                <h3>AWAY</h3>
-                <p id="guestScore"></p>
-                <div class="btn-container">
-                    <button id="gOne" onclick="gaddOne()">+1</button>
-                    <button id="gTwo" onclick="gaddTwo()">+2</button>
-                    <button id="gThree" onclick="gaddThree()">+3</button>
+                <div class="box">
+                    <h3 class="bit-800">AWAY</h3>
+                    <p id="guestScore" class="bit-800 scorebox"></p>
+                    <div class="btn-container">
+                        <button id="gOne" onclick="gaddOne()"class="bit-100">+1</button>
+                        <button id="gTwo" onclick="gaddTwo()"class="bit-100">+2</button>
+                        <button id="gThree" onclick="gaddThree()"class="bit-100">+3</button>
+                    </div>
                 </div>
             </div>
         </div>
